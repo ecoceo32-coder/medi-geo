@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://medi-geo.com/sitemap.xml

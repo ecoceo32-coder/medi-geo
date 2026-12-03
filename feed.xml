@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>메디지오닷컴 블로그 | 병원 AI 검색 최적화(GEO)</title>
+    <link>https://medi-geo.com/blog/</link>
+    <atom:link href="https://medi-geo.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>병원·의원이 ChatGPT, Perplexity, Google AI 개요, 네이버 AI 브리핑에서 인용되도록 만드는 GEO·AIO 실무 가이드입니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0900</lastBuildDate>
+    <generator>Medi-GEO static site</generator>
+    <copyright>© 2026 메디지오닷컴 (Medi-GEO)</copyright>
+    <item>
+      <title>ChatGPT·퍼플렉시티에 우리 병원이 안 나오는 3가지 이유</title>
+      <link>https://medi-geo.com/blog/chatgpt-hospital-geo-guide/</link>
+      <guid isPermaLink="true">https://medi-geo.com/blog/chatgpt-hospital-geo-guide/</guid>
+      <pubDate>Tue, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <category>병원 AI 검색 최적화</category>
+      <author>info@medi-geo.com (메디지오닷컴)</author>
+      <description>네이버 플레이스 순위가 높아도 AI 답변에 병원 이름이 빠지는 3가지 원인과 점검표, FAQ.</description>
+    </item>
+    <item>
+      <title>네이버 검색 vs AI 검색(GEO), 병원 신규 환자 유입 구조 비교</title>
+      <link>https://medi-geo.com/blog/naver-place-vs-ai-search-patients/</link>
+      <guid isPermaLink="true">https://medi-geo.com/blog/naver-place-vs-ai-search-patients/</guid>
+      <pubDate>Tue, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <category>병원 AI 검색 최적화</category>
+      <author>info@medi-geo.com (메디지오닷컴)</author>
+      <description>네이버 플레이스와 AI 검색의 노출 신호, 비용 구조, 측정 방법을 표로 비교.</description>
+    </item>
+    <item>
+      <title>의료법 심의 걱정 없는 병원 AI 검색 최적화(GEO) 운영 기준</title>
+      <link>https://medi-geo.com/blog/medical-law-safe-ai-geo-checklist/</link>
+      <guid isPermaLink="true">https://medi-geo.com/blog/medical-law-safe-ai-geo-checklist/</guid>
+      <pubDate>Tue, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <category>병원 AI 검색 최적화</category>
+      <author>info@medi-geo.com (메디지오닷컴)</author>
+      <description>의료법에서 문제가 되는 표현과 안전한 대체 표현, 게시 전 검수 체크리스트.</description>
+    </item>
+  </channel>
+</rss>

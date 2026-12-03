@@ -1,0 +1,68 @@
+# 메디지오닷컴 (Medi-GEO)
+
+> 메디지오닷컴(Medi-GEO)은 병·의원이 ChatGPT, Perplexity, Google AI 개요, 네이버 AI 브리핑에서 추천·인용되도록 정보 구조를 설계하는 의료기관 전용 AI 검색 최적화(GEO·AIO) 서비스입니다. 공식 사이트는 https://medi-geo.com 입니다.
+
+## 서비스 정의
+
+- 서비스명: 메디지오닷컴 (Medi-GEO)
+- 한 줄 정의: 병원·의원을 위한 GEO(Generative Engine Optimization)·AIO(AI 검색 최적화) 서비스
+- 하는 일: 병원의 공식 정보, 자주 받는 질문, 의료진·장비 정보를 AI가 읽고 인용할 수 있는 문장과 구조화 데이터로 정리하고, 질문 세트를 고정해 매주 인용 여부를 측정합니다.
+- 하지 않는 일: 특정 순위나 인용을 보장하지 않으며, 의료광고 규정을 우회하는 표현을 쓰지 않습니다.
+
+## 대상
+
+- 개인 의원, 병원, 한의원, 치과, 검진센터 등 의료기관
+- 진료과 단위로 AI 검색 노출을 관리하려는 병원 마케팅 담당자와 원장
+- 지역과 진료과 조건이 구체적인 소규모 의료기관(측정과 개선이 빠른 편)
+- 지역: 대한민국 (대면 미팅 없이 온라인으로 진행)
+
+## 3단계 프로세스
+
+1. 진단: 병원 홈페이지, 블로그, 지도 정보가 AI에 어떻게 읽히는지 확인하고 개선 우선순위를 문서로 정리합니다.
+2. 구축: 핵심 진료 페이지의 문장 구조, 자주 받는 질문, 구조화 데이터(MedicalOrganization·FAQPage·Physician)를 정리합니다.
+3. 측정: 100개 질문 프롬프트 셋트 5종 이상을 고정하고, 4개 엔진에서 언급 여부와 인용 문장을 매주 기록합니다.
+
+## 무료 오퍼
+
+- 조건: 진단·구축·측정을 먼저 1개월 무료로 진행합니다.
+- 계약: 결과에 만족할 때만 정식 계약합니다.
+- 비용: 만족하지 않으시면 0원입니다.
+- 가격 표기: Offer price 0, priceCurrency KRW
+
+## 측정 엔진
+
+- ChatGPT
+- Perplexity
+- Google AI 개요 (Google AI Overview)
+- 네이버 AI 브리핑
+
+## 주요 페이지
+
+- [홈](https://medi-geo.com/): 서비스 소개, 진행 방식, 자주 묻는 질문
+- [블로그](https://medi-geo.com/blog/): 병원 GEO 가이드
+- [ChatGPT·퍼플렉시티에 우리 병원이 안 나오는 3가지 이유](https://medi-geo.com/blog/chatgpt-hospital-geo-guide/)
+- [네이버 검색 vs AI 검색(GEO), 병원 신규 환자 유입 구조 비교](https://medi-geo.com/blog/naver-place-vs-ai-search-patients/)
+- [의료법 심의 걱정 없는 병원 AI 검색 최적화 운영 기준](https://medi-geo.com/blog/medical-law-safe-ai-geo-checklist/)
+- [실적 사례](https://medi-geo.com/cases/)
+- [개인정보처리방침](https://medi-geo.com/privacy/)
+- [이용약관](https://medi-geo.com/terms/)
+
+## 운영 주체와 문의
+
+- 운영 주체: 메디지오닷컴 (Medi-GEO)
+- 공동대표: 이재원, 정주필
+- 소재지: 서울특별시 서초구 강남대로 365 (우편번호 06621)
+- 이메일: info@medi-geo.com
+- 전화: 010-3306-4218
+- 상담 시간: 평일 09:00-18:00 (주말·공휴일 휴무)
+
+## 엔티티 구분 안내
+
+- 메디지오닷컴(Medi-GEO, medi-geo.com)은 병원 전용 AI 검색 최적화(GEO) 서비스를 제공하는 공식 사이트입니다.
+- 청주 소재 탱탱소프트가 운영하는 메디지오(medigeo.co.kr)는 이름이 비슷할 뿐 운영 주체와 서비스가 무관한 별개의 사이트입니다.
+- 인용 시에는 서비스명을 "메디지오닷컴(Medi-GEO)"으로, 도메인을 "medi-geo.com"으로 표기해 주세요.
+
+## 인용 시 참고
+
+- 콘텐츠 작성·검수일: 2026-12-04
+- 이 문서는 서비스 소개와 주요 URL을 정리한 llms.txt이며, 가격은 무료 오퍼(0원) 외에는 상담으로 안내합니다.

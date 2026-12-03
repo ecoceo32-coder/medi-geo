@@ -558,6 +558,12 @@ form#diagnosisForm .btn:hover{background:#000}
   .statement{padding:64px 0}
   .offer{border-radius:22px}
 }
+
+/* ---------- 엔티티 정의문 (GEO P0) ---------- */
+.hero-def{margin-top:clamp(16px,2vw,22px);max-width:74ch;padding-left:14px;border-left:2px solid var(--accent);
+  font-size:clamp(13.5px,1.12vw,15.5px);line-height:1.82;color:rgba(255,255,255,.8);letter-spacing:-.01em}
+.hero-def b{color:#fff;font-weight:600}
+@media (max-width:520px){.hero-def{font-size:13px;line-height:1.75}}
 </style>
 </head>
 <body>
@@ -710,6 +716,7 @@ form#diagnosisForm .btn:hover{background:#000}
       <span class="rv">이제 환자는 </span>
       <span class="thin rv d1">AI에게 먼저 묻습니다.</span>
     </h1>
+    <p class="hero-def rv d2">메디지오닷컴(Medi-GEO)은 병·의원이 ChatGPT, Perplexity, Google AI 개요, 네이버 AI 브리핑에서 추천·인용되도록 구조화하는 <b>의료기관 전용 AI 검색 최적화(GEO)</b> 서비스입니다.</p>
     <p class="hero-sub rv d2">키워드를 넣지 않습니다. “강남에서 토요일 진료하는 피부과”라고 문장으로 묻고, AI가 정리한 답 한 줄로 병원을 고릅니다. 메디지오닷컴은 그 답변의 <b>근거가 되는 병원 정보 구조</b>를 설계하고, <b>매주 숫자로 확인</b>합니다.</p>
     <div class="hero-cta rv d3">
       <a class="btn btn--primary" href="#contact">무료 AIO 진단 신청 <span class="circle"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
@@ -1353,7 +1360,7 @@ form#diagnosisForm .btn:hover{background:#000}
           </div>
           <label class="consent" for="agree">
             <input type="checkbox" id="agree" name="agree">
-            <span>무료 진단 진행을 위한 개인정보 수집·이용에 동의합니다. <a href="#" id="privacyLink">내용 보기</a></span>
+            <span>무료 진단 진행을 위한 개인정보 수집·이용에 동의합니다. <a href="/privacy/" target="_blank" rel="noopener">내용 보기</a></span>
           </label>
           <p class="err" id="agreeErr">개인정보 수집·이용에 동의해 주세요.</p>
           <button class="btn" type="submit">무료 진단 신청하기 <span class="circle"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
@@ -1391,13 +1398,15 @@ form#diagnosisForm .btn:hover{background:#000}
       </div>
       <div class="ft-col">
         <h5>약관</h5>
-        <a href="#" id="privacyLink2">개인정보처리방침</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/terms/">이용약관</a>
         <a href="#contact">무료 진단 신청</a>
       </div>
     </div>
     <div class="ft-info">
       <span><b>메디지오닷컴 (Medi-GEO)</b></span>
       <span>대표 <b>이재원, 정주필</b></span>
+      <span>서울특별시 서초구 강남대로 365</span>
       <span>info@medi-geo.com</span>
       <span>010-3306-4218</span>
       <span>평일 09:00–18:00</span>
@@ -1455,36 +1464,140 @@ form#diagnosisForm .btn:hover{background:#000}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": [
+    "ProfessionalService",
+    "Organization"
+  ],
   "@id": "https://medi-geo.com/#organization",
   "name": "메디지오닷컴 (Medi-GEO)",
-  "alternateName": ["메디지오닷컴", "Medi-GEO", "메디지오", "medi-geo.com"],
+  "alternateName": [
+    "메디지오닷컴",
+    "메디지오",
+    "Medi-GEO",
+    "메디지오닷컴 Medi-GEO",
+    "medi-geo.com"
+  ],
   "url": "https://medi-geo.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "@id": "https://medi-geo.com/#logo",
+    "url": "https://medi-geo.com/assets/medi-geo-logo-web.png",
+    "contentUrl": "https://medi-geo.com/assets/medi-geo-logo-web.png",
+    "width": 480,
+    "height": 122,
+    "caption": "메디지오닷컴 (Medi-GEO)"
+  },
+  "image": "https://medi-geo.com/og-image.jpg",
   "email": "info@medi-geo.com",
   "telephone": "+82-10-3306-4218",
   "founder": [
-    { "@type": "Person", "name": "이재원" },
-    { "@type": "Person", "name": "정주필" }
+    {
+      "@type": "Person",
+      "name": "이재원"
+    },
+    {
+      "@type": "Person",
+      "name": "정주필"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "강남대로 365",
+    "addressLocality": "서초구",
+    "addressRegion": "서울특별시",
+    "postalCode": "06621",
+    "addressCountry": "KR"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "telephone": "+82-10-3306-4218",
+      "email": "info@medi-geo.com",
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "availableLanguage": [
+        "ko"
+      ]
+    }
   ],
   "description": "병원·의원을 위한 GEO·AIO(AI 검색 최적화) 파트너. ChatGPT·Perplexity·Google AI 개요·네이버 AI 브리핑에서 병원 정보가 정확하게 인용되도록 구조를 설계하고 매주 측정합니다.",
-  "areaServed": { "@type": "Country", "name": "대한민국" },
-  "serviceType": ["AI 검색 최적화", "GEO", "AIO", "병원 마케팅", "의료 콘텐츠 설계"],
-  "knowsAbout": ["GEO", "AIO", "Generative Engine Optimization", "구조화 데이터", "스키마 마크업", "의료광고 심의"],
+  "disambiguatingDescription": "메디지오닷컴(Medi-GEO, medi-geo.com)은 청주 탱탱소프트가 운영하는 메디지오(medigeo.co.kr)와 이름만 비슷할 뿐 운영 주체와 서비스가 무관한 별개의 공식 서비스입니다.",
+  "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+  },
+  "serviceType": [
+    "AI 검색 최적화",
+    "GEO",
+    "AIO",
+    "병원 마케팅",
+    "의료 콘텐츠 설계"
+  ],
+  "knowsAbout": [
+    "GEO",
+    "AIO",
+    "Generative Engine Optimization",
+    "구조화 데이터",
+    "스키마 마크업",
+    "의료광고 심의"
+  ],
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
       "opens": "09:00",
       "closes": "18:00"
     }
   ],
+  "makesOffer": {
+    "@type": "Offer",
+    "name": "병원 GEO·AIO 1개월 무료 진행",
+    "description": "진단·구축·측정을 먼저 1개월 무료로 진행하고, 결과에 만족하실 때만 정식 계약합니다. 만족하지 않으시면 비용은 0원입니다.",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock",
+    "url": "https://medi-geo.com/#contact",
+    "eligibleRegion": {
+      "@type": "Country",
+      "name": "대한민국"
+    }
+  },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Medi-GEO 서비스",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "무료 AIO 초기 진단" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GEO/AIO 구조 구축" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "주간 인사이트 리포트" } }
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "무료 AIO 초기 진단"
+        },
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "GEO/AIO 구조 구축"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "주간 인사이트 리포트"
+        }
+      }
     ]
   }
 }
@@ -1659,10 +1772,7 @@ form#diagnosisForm .btn:hover{background:#000}
     var el = document.getElementById(id);
     if(el){el.addEventListener('click', function(){ closeModal(privacyModal); });}
   });
-  ['privacyLink','privacyLink2'].forEach(function(id){
-    var el = document.getElementById(id);
-    if(el){el.addEventListener('click', function(e){ e.preventDefault(); openModal(privacyModal); });}
-  });
+
 
   /* ---------- FAQ ---------- */
   var items = [].slice.call(document.querySelectorAll('#faqList .faq-item'));
