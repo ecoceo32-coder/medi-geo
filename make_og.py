@@ -84,7 +84,7 @@ d.rounded_rectangle([X + 4, y3 + 74, X + uw * 0.62, y3 + 80], radius=3, fill=(20
 oy = y3 + 112
 fof = font("Bold", 25)
 o1 = "무료 AI 검색 진단"
-o2 = "파일럿 100만 · 월 구독 200만"
+o2 = "월 구독 200만"
 w1 = d.textlength(o1, font=fof)
 w2 = d.textlength(o2, font=fof)
 pill_w = 44 + w1 + 26 + (44 + 26) + w2 + 26
@@ -100,7 +100,7 @@ d.text((cx, oy), o2, font=fof, fill=TEAL)
 
 # --- bottom line -----------------------------------------------------
 fbt = font("Medium", 20)
-d.text((X, H - 62), "medi-geo.com  ·  무료 진단 · 파일럿 100만 원 · 월 구독 200만 원 (VAT 별도)",
+d.text((X, H - 62), "medi-geo.com  ·  무료 진단 · 월 구독 200만 원 (VAT 별도)",
        font=fbt, fill=MUTED)
 
 img.save(OUT, "JPEG", quality=92, optimize=True, progressive=True)
