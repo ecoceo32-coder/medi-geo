@@ -1792,12 +1792,12 @@ form#diagnosisForm .btn:hover{background:#000}
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>무료 진단 후 희망 시 월 구독 200만 원 (VAT 별도)</span>
         </div>
-        <form id="diagnosisForm" novalidate action="https://formsubmit.co/ecoceo32@gmail.com" method="POST" accept-charset="UTF-8"
-              data-endpoint="https://formsubmit.co/ajax/ecoceo32@gmail.com"
+        <form id="diagnosisForm" novalidate action="https://script.google.com/macros/s/AKfycbzUdCHz-QzJ_j--yq1klr6GLsvODcN6lSFvLZ2AtEyr4Tjj36pgZISmFRJFI0fgggoC/exec" method="POST" accept-charset="UTF-8"
+              data-endpoint="https://script.google.com/macros/s/AKfycbzUdCHz-QzJ_j--yq1klr6GLsvODcN6lSFvLZ2AtEyr4Tjj36pgZISmFRJFI0fgggoC/exec"
               data-live="true">
-          <!-- data-live="true": 실서버(FormSubmit)로 실제 접수됩니다. 수신 주소는 action·data-endpoint 값입니다. -->
-          <input type="hidden" name="_subject" value="[Medi-GEO] 무료 AIO 진단 신청">
-          <input type="hidden" name="_template" value="table">
+          <!-- data-live="true": 모든 홈페이지 공용 Google Apps Script 웹앱(assets/intake.js)으로 실제 접수됩니다. -->
+          <input type="hidden" name="site" value="medigeo">
+          <input type="hidden" name="form" value="무료 AIO 진단 신청">
           <div class="field" id="f-name">
             <label for="hospital">병원·의원명 <span class="req">*</span></label>
             <input type="text" id="hospital" name="hospital" placeholder="예) ○○피부과의원" autocomplete="organization">
@@ -1932,6 +1932,7 @@ form#diagnosisForm .btn:hover{background:#000}
 </div>
 
 <noscript><style>.rv{opacity:1 !important;transform:none !important}.menu{display:none}</style></noscript>
+<script src="assets/intake.js?v=20261214a"></script>
 <script>
 (function(){
   'use strict';
@@ -2271,22 +2272,11 @@ form#diagnosisForm .btn:hover{background:#000}
 
       if(!isLive){ finish(d); return; }
 
-      var endpoint = form.getAttribute('data-endpoint');
-      if(!endpoint){ finish(d); return; }
       if(submitBtn){submitBtn.disabled = true;}
-      fetch(endpoint, {
-        method:'POST',
-        headers:{'Accept':'application/json'},
-        body:new FormData(form)
-      }).then(function(res){
-        if(!res.ok){throw new Error('HTTP ' + res.status);}
-        return res;
-      }).then(function(){
-        finish(d);
-      }).catch(function(){
-        showToast('전송에 실패했습니다. 잠시 후 다시 시도해 주세요.');
-      }).then(function(){
+      Intake.sendForm('medigeo', '무료 AIO 진단 신청', form).then(function(ok){
         if(submitBtn){submitBtn.disabled = false;}
+        if(ok){ finish(d); }
+        else { showToast('전송에 실패했습니다. 잠시 후 다시 시도해 주세요.'); }
       });
     });
     ['hospital','person','phone','agree'].forEach(function(id){
