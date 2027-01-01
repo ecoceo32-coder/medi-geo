@@ -119,10 +119,10 @@ h1,h2,h3,h4,p,figure{margin:0}
 .hdr{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
 .hdr.scrolled{background:#08080A;border-bottom-color:var(--line-dark-2)}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
-.brand{display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;background:#fff;border-radius:10px;line-height:0;flex:0 0 auto;transition:opacity .25s}
+.brand{display:inline-flex;align-items:center;justify-content:center;line-height:0;flex:0 0 auto;transition:opacity .25s}
 .brand:hover{opacity:.88}
-.brand img{display:block;height:30px;width:auto}
-@media (max-width:560px){.brand{padding:6px 9px;border-radius:9px}.brand img{height:25px}}
+.brand img{display:block;height:36px;width:auto}
+@media (max-width:560px){.brand img{height:30px}}
 .nav{display:flex;align-items:center;gap:4px}
 .nav a{position:relative;font-size:14.5px;font-weight:500;color:rgba(255,255,255,.72);padding:10px 14px;border-radius:8px;transition:color .25s;letter-spacing:-.01em}
 .nav a:hover{color:#fff}
@@ -567,7 +567,7 @@ form#diagnosisForm .btn:hover{background:#000}
 <header class="hdr" id="header">
   <div class="hdr-in">
     <a class="brand" href="/" aria-label="메디지오닷컴 Medi-GEO 홈">
-      <img src="/assets/medi-geo-logo-web.png" alt="메디지오닷컴 Medi-GEO" width="480" height="122" decoding="async">
+      <img src="/assets/medi-geo-logo-reverse.svg" alt="메디지오닷컴 Medi-GEO" width="507" height="120" decoding="async">
     </a>
     <nav class="nav" aria-label="주 메뉴">
       <a href="/#shift">왜 GEO인가</a>

@@ -120,10 +120,10 @@ h1,h2,h3,h4,p,figure{margin:0}
 .hdr{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
 .hdr.scrolled{background:#08080A;border-bottom-color:var(--line-dark-2)}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
-.brand{display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;background:#fff;border-radius:10px;line-height:0;flex:0 0 auto;transition:opacity .25s}
+.brand{display:inline-flex;align-items:center;justify-content:center;line-height:0;flex:0 0 auto;transition:opacity .25s}
 .brand:hover{opacity:.88}
-.brand img{display:block;height:30px;width:auto}
-@media (max-width:560px){.brand{padding:6px 9px;border-radius:9px}.brand img{height:25px}}
+.brand img{display:block;height:36px;width:auto}
+@media (max-width:560px){.brand img{height:30px}}
 .nav{display:flex;align-items:center;gap:4px}
 .nav a{position:relative;font-size:14.5px;font-weight:500;color:rgba(255,255,255,.72);padding:10px 14px;border-radius:8px;transition:color .25s;letter-spacing:-.01em}
 .nav a:hover{color:#fff}
@@ -552,7 +552,7 @@ form#diagnosisForm .btn:hover{background:#000}
 .sub-body p,.sub-body li{font-size:16px;line-height:1.8;color:#c9cad1;}
 .sub-cta{margin-top:48px;padding:28px;border-radius:16px;background:#111827;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "병원 홈페이지 robots.txt·llms.txt 점검 가이드", "description": "AI 검색에 병원이 안 나올 때 서버 설정부터 확인합니다. robots.txt에서 GPTBot·OAI-SearchBot 같은 AI 크롤러를 막고 있는지 찾는 방법과, llms.txt로 병원 정보를 요약해 두는 절차를 정리했습니다.", "image": ["https://medi-geo.com/og-image.jpg"], "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "ko-KR", "author": {"@type": "Person", "name": "정주필", "url": "https://medi-geo.com/#organization"}, "publisher": {"@type": "Organization", "name": "메디지오닷컴 (Medi-GEO)", "url": "https://medi-geo.com/", "logo": {"@type": "ImageObject", "url": "https://medi-geo.com/assets/medi-geo-logo-web.png", "width": 480, "height": 122}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://medi-geo.com/blog/hospital-robots-llms-txt/"}, "isPartOf": {"@type": "Blog", "name": "메디지오닷컴 병원 GEO 블로그", "url": "https://medi-geo.com/blog/"}, "articleSection": "병원 AI 검색 최적화"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "병원 홈페이지 robots.txt·llms.txt 점검 가이드", "description": "AI 검색에 병원이 안 나올 때 서버 설정부터 확인합니다. robots.txt에서 GPTBot·OAI-SearchBot 같은 AI 크롤러를 막고 있는지 찾는 방법과, llms.txt로 병원 정보를 요약해 두는 절차를 정리했습니다.", "image": ["https://medi-geo.com/og-image.jpg"], "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "ko-KR", "author": {"@type": "Person", "name": "정주필", "url": "https://medi-geo.com/#organization"}, "publisher": {"@type": "Organization", "name": "메디지오닷컴 (Medi-GEO)", "url": "https://medi-geo.com/", "logo": {"@type": "ImageObject", "url": "https://medi-geo.com/assets/medi-geo-logo-web.png", "width": 960, "height": 227}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://medi-geo.com/blog/hospital-robots-llms-txt/"}, "isPartOf": {"@type": "Blog", "name": "메디지오닷컴 병원 GEO 블로그", "url": "https://medi-geo.com/blog/"}, "articleSection": "병원 AI 검색 최적화"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://medi-geo.com/"}, {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://medi-geo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "병원 홈페이지 robots.txt·llms.txt 점검 가이드", "item": "https://medi-geo.com/blog/hospital-robots-llms-txt/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "robots.txt에서 막으면 검색에서 빠지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. Disallow는 크롤러에게 읽지 말라고 요청하는 규칙이고, 이미 색인된 페이지를 내리는 명령이 아닙니다. 색인에서 빼려면 페이지의 noindex 메타 태그나 서버 헤더를 써야 합니다."}}, {"@type": "Question", "name": "GPTBot을 막으면 ChatGPT 검색에도 병원이 안 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "GPTBot과 OAI-SearchBot, ChatGPT-User는 서로 다른 이름입니다. 학습용 수집을 막는 설정과 검색 색인용 수집은 따로 관리되므로, 어느 봇이 무엇을 하는지는 각 운영사의 공개 문서에서 확인하고 차단 범위를 정해야 합니다."}}, {"@type": "Question", "name": "llms.txt를 넣으면 AI 답변에 병원이 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "보장되지 않습니다. 구글은 검색이 llms.txt를 사용하지 않는다고 밝혔고, 다른 사이트의 파일을 읽는다고 공개한 AI 운영사도 없습니다. 병원 정보를 한 곳에 정리해 두는 안내문으로 보고, 노출 효과는 별도로 측정해야 합니다."}}, {"@type": "Question", "name": "네이버 블로그만 운영하면 안 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "블로그 글은 네이버 도메인 안에 있어서, 외부 AI가 인용할 원문으로 쓰이기 어렵습니다. 진료시간과 비급여처럼 반복해서 확인되는 사실은 병원 자체 도메인의 페이지에 두고, 블로그는 그 페이지로 사람을 보내는 역할로 쓰는 편이 낫습니다."}}]}</script>
 <style>
@@ -570,7 +570,7 @@ form#diagnosisForm .btn:hover{background:#000}
 <header class="hdr" id="header">
   <div class="hdr-in">
     <a class="brand" href="/" aria-label="메디지오닷컴 Medi-GEO 홈">
-      <img src="/assets/medi-geo-logo-web.png" alt="메디지오닷컴 Medi-GEO" width="480" height="122" decoding="async">
+      <img src="/assets/medi-geo-logo-reverse.svg" alt="메디지오닷컴 Medi-GEO" width="507" height="120" decoding="async">
     </a>
     <nav class="nav" aria-label="주 메뉴">
       <a href="/#shift">왜 GEO인가</a>

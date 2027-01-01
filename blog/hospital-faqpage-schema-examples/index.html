@@ -120,10 +120,10 @@ h1,h2,h3,h4,p,figure{margin:0}
 .hdr{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
 .hdr.scrolled{background:#08080A;border-bottom-color:var(--line-dark-2)}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
-.brand{display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;background:#fff;border-radius:10px;line-height:0;flex:0 0 auto;transition:opacity .25s}
+.brand{display:inline-flex;align-items:center;justify-content:center;line-height:0;flex:0 0 auto;transition:opacity .25s}
 .brand:hover{opacity:.88}
-.brand img{display:block;height:30px;width:auto}
-@media (max-width:560px){.brand{padding:6px 9px;border-radius:9px}.brand img{height:25px}}
+.brand img{display:block;height:36px;width:auto}
+@media (max-width:560px){.brand img{height:30px}}
 .nav{display:flex;align-items:center;gap:4px}
 .nav a{position:relative;font-size:14.5px;font-weight:500;color:rgba(255,255,255,.72);padding:10px 14px;border-radius:8px;transition:color .25s;letter-spacing:-.01em}
 .nav a:hover{color:#fff}
@@ -552,7 +552,7 @@ form#diagnosisForm .btn:hover{background:#000}
 .sub-body p,.sub-body li{font-size:16px;line-height:1.8;color:#c9cad1;}
 .sub-cta{margin-top:48px;padding:28px;border-radius:16px;background:#111827;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "병원 FAQPage 구조화 데이터, 실제 코드 3가지 예시", "description": "진료시간·주차·검사 안내를 FAQPage 구조화 데이터로 옮기는 실제 코드 세 가지와 흔한 오류를 정리했습니다. 구글 FAQ 리치 결과가 2026년 5월 종료된 뒤 무엇을 기준으로 점검해야 하는지도 다룹니다.", "image": ["https://medi-geo.com/og-image.jpg"], "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "ko-KR", "author": {"@type": "Person", "name": "정주필", "url": "https://medi-geo.com/#organization"}, "publisher": {"@type": "Organization", "name": "메디지오닷컴 (Medi-GEO)", "url": "https://medi-geo.com/", "logo": {"@type": "ImageObject", "url": "https://medi-geo.com/assets/medi-geo-logo-web.png", "width": 480, "height": 122}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://medi-geo.com/blog/hospital-faqpage-schema-examples/"}, "isPartOf": {"@type": "Blog", "name": "메디지오닷컴 병원 GEO 블로그", "url": "https://medi-geo.com/blog/"}, "articleSection": "병원 AI 검색 최적화"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "병원 FAQPage 구조화 데이터, 실제 코드 3가지 예시", "description": "진료시간·주차·검사 안내를 FAQPage 구조화 데이터로 옮기는 실제 코드 세 가지와 흔한 오류를 정리했습니다. 구글 FAQ 리치 결과가 2026년 5월 종료된 뒤 무엇을 기준으로 점검해야 하는지도 다룹니다.", "image": ["https://medi-geo.com/og-image.jpg"], "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "ko-KR", "author": {"@type": "Person", "name": "정주필", "url": "https://medi-geo.com/#organization"}, "publisher": {"@type": "Organization", "name": "메디지오닷컴 (Medi-GEO)", "url": "https://medi-geo.com/", "logo": {"@type": "ImageObject", "url": "https://medi-geo.com/assets/medi-geo-logo-web.png", "width": 960, "height": 227}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://medi-geo.com/blog/hospital-faqpage-schema-examples/"}, "isPartOf": {"@type": "Blog", "name": "메디지오닷컴 병원 GEO 블로그", "url": "https://medi-geo.com/blog/"}, "articleSection": "병원 AI 검색 최적화"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://medi-geo.com/"}, {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://medi-geo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "병원 FAQPage 구조화 데이터, 실제 코드 3가지 예시", "item": "https://medi-geo.com/blog/hospital-faqpage-schema-examples/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "FAQPage를 넣으면 검색 결과에 질문 상자가 뜨나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 5월 7일부로 구글 검색의 FAQ 리치 결과 표시가 종료되어 화면에 뜨지 않습니다. 남는 것은 검색엔진과 AI가 질문과 답변을 짝으로 읽는 구조입니다."}}, {"@type": "Question", "name": "FAQPage와 QAPage 중 무엇을 써야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사이트가 직접 정리한 자주 묻는 질문이면 FAQPage입니다. 환자가 올린 질문에 여러 답변이 달리는 게시판형이면 QAPage를 씁니다. 두 타입은 한 페이지에 같이 넣지 않습니다."}}, {"@type": "Question", "name": "문항은 몇 개까지 넣을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "schema.org에 문항 수 상한은 없습니다. 다만 화면에 실제로 보이는 문항만 넣어야 하므로, 홈페이지에 노출한 4~8개가 자연스러운 범위입니다."}}, {"@type": "Question", "name": "코드가 맞는지 어떻게 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "JSON 구문과 타입은 Schema Markup Validator로, 페이지 인식은 Rich Results Test로 확인합니다. FAQPage는 이제 리치 결과 대상이 아니므로 리치 결과가 없다는 안내가 정상입니다."}}]}</script>
 <style>
@@ -570,7 +570,7 @@ form#diagnosisForm .btn:hover{background:#000}
 <header class="hdr" id="header">
   <div class="hdr-in">
     <a class="brand" href="/" aria-label="메디지오닷컴 Medi-GEO 홈">
-      <img src="/assets/medi-geo-logo-web.png" alt="메디지오닷컴 Medi-GEO" width="480" height="122" decoding="async">
+      <img src="/assets/medi-geo-logo-reverse.svg" alt="메디지오닷컴 Medi-GEO" width="507" height="120" decoding="async">
     </a>
     <nav class="nav" aria-label="주 메뉴">
       <a href="/#shift">왜 GEO인가</a>
