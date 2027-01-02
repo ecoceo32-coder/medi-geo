@@ -549,15 +549,25 @@ h1,h2,h3,h4,p,figure{margin:0}
 @media (max-width:620px){.sol-grid{grid-template-columns:1fr}}
 
 /* ---------- process ---------- */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
-.step{border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:4px 4px 18px 18px;background:#fff;padding:24px}
-.step:nth-child(2){border-top-color:var(--sky)}
-.step:nth-child(3){border-top-color:var(--gold)}
-.step-num{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--muted-2)}
-.step h3{margin-top:8px;font-size:20px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
-.step-price{display:inline-block;margin-top:8px;font-size:12px;font-weight:800;color:var(--teal);background:#E7F3F2;padding:3px 9px;border-radius:999px}
-.step p{margin-top:10px;font-size:14px;line-height:1.68;color:var(--muted)}
-@media (max-width:860px){.steps{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.step{display:flex;flex-direction:column;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:4px 4px 18px 18px;background:#fff;padding:14px 14px 22px}
+.step:nth-child(2){border-top-color:var(--teal-2)}
+.step:nth-child(3){border-top-color:var(--sky)}
+.step:nth-child(4){border-top-color:var(--gold)}
+.step-fig{aspect-ratio:500 / 430;border-radius:12px;background:#FAF7ED;border:1px solid rgba(14,34,53,.06);overflow:hidden}
+.step-fig img{width:100%;height:100%;object-fit:contain}
+.step-top{display:flex;align-items:center;gap:8px;margin-top:16px}
+.step-badge{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:11px;background:#E7F3F2;color:var(--teal);font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.02em}
+.step:nth-child(3) .step-badge{background:#E8F2F8;color:#1E6E93}
+.step:nth-child(4) .step-badge{background:#FBF1D6;color:#8A6A12}
+.step-kicker{font-size:12px;font-weight:800;color:var(--muted-2);letter-spacing:.06em}
+.step h3{margin-top:12px;font-size:18.5px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.3}
+.step-meta{margin-top:8px;font-size:12.5px;font-weight:800;color:var(--teal);line-height:1.5}
+.step:nth-child(3) .step-meta{color:#1E6E93}
+.step:nth-child(4) .step-meta{color:#8A6A12}
+.step p{margin-top:9px;font-size:13.5px;line-height:1.68;color:var(--muted)}
+@media (max-width:1080px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.steps{grid-template-columns:1fr}.step{padding:16px 16px 24px}.step-fig{max-width:250px}}
 
 /* ---------- pricing ---------- */
 .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;align-items:stretch}
@@ -1069,28 +1079,38 @@ h1,h2,h3,h4,p,figure{margin:0}
 <section class="sec" id="process">
   <div class="wrap">
     <p class="label">PROCESS</p>
-    <h2 class="h2">진단 → 구축 → 측정,<br>매주 같은 질문으로 확인합니다.</h2>
-    <p class="lead">1단계 무료 GEO 진단은 0원입니다. 진단 결과를 보신 뒤 월 구독으로 구축과 측정을 이어가면, 같은 질문 세트로 매주 변화를 확인합니다.</p>
-    <div class="steps">
-      <article class="step">
-        <p class="step-num">STEP 01</p>
+    <h2 class="h2">진단 → 구축 → 배포 → 측정,<br>매주 같은 질문으로 확인합니다.</h2>
+    <p class="lead">1단계 무료 GEO 진단은 0원입니다. 진단 결과를 보신 뒤 월 구독으로 구축·배포와 측정을 이어가면, 같은 질문 세트로 매주 변화를 확인합니다.</p>
+    <ol class="steps">
+      <li class="step">
+        <figure class="step-fig"><img src="/assets/process/step-1.webp" width="500" height="430" alt="1단계 무료 GEO 진단 — 돋보기로 AI 질문 말풍선과 막대 그래프를 확인하는 일러스트" loading="lazy" decoding="async"></figure>
+        <div class="step-top"><span class="step-badge">01</span><span class="step-kicker">1단계</span></div>
         <h3>무료 GEO 진단</h3>
-        <span class="step-price">0원 · 영업일 3일 이내 회신</span>
-        <p>병원명과 홈페이지 주소, 핵심 진료과를 알려주시면 5개 AI 엔진에서 현재 언급 여부와 AI가 읽기 어려운 구조를 확인해 개선 우선순위 리포트를 보내드립니다.</p>
-      </article>
-      <article class="step">
-        <p class="step-num">STEP 02</p>
-        <h3>구축</h3>
-        <span class="step-price">구조화 · 콘텐츠 · 매체 배포</span>
-        <p>정보 구조와 구조화 데이터를 정리하고 대표 진료 페이지·FAQ 콘텐츠를 만듭니다. 자체 3대 매체, ABB PR, 약 30개 자체 블로그·채널로 객관적 병원 정보를 확산하고, 모든 콘텐츠는 의료광고 기준 검수를 거칩니다.</p>
-      </article>
-      <article class="step">
-        <p class="step-num">STEP 03</p>
-        <h3>측정</h3>
-        <span class="step-price">매주 같은 질문 세트</span>
-        <p>같은 질문 세트로 매주 5개 AI 엔진을 측정합니다. GEO 종합 지수, 5대 영역 점수, AI 플랫폼별 언급률·출처 인용률, 경쟁 병원 비교를 주간·월간 리포트로 갱신합니다.</p>
-      </article>
-    </div>
+        <p class="step-meta">한국어 질문 · 무료(0원) · 영업일 3일</p>
+        <p>5개 AI 엔진에 한국어 질문을 넣어 병원 언급·인용 현황을 확인합니다. 병원명과 홈페이지 주소, 핵심 진료과를 알려주시면 AI가 읽기 어려운 구조까지 진단해 개선 우선순위 리포트를 보내드립니다.</p>
+      </li>
+      <li class="step">
+        <figure class="step-fig"><img src="/assets/process/step-2.webp" width="500" height="430" alt="2단계 구조화·콘텐츠 구축 — 문서와 구조화 데이터 노드가 연결된 일러스트" loading="lazy" decoding="async"></figure>
+        <div class="step-top"><span class="step-badge">02</span><span class="step-kicker">2단계</span></div>
+        <h3>구조화·콘텐츠 구축</h3>
+        <p class="step-meta">진료 페이지 · FAQ · 구조화 데이터</p>
+        <p>정보 구조와 구조화 데이터(스키마)를 정리하고 대표 진료 페이지·자주 묻는 질문(FAQ) 콘텐츠를 만듭니다. AI가 읽고 인용할 수 있는 구조로 정비합니다.</p>
+      </li>
+      <li class="step">
+        <figure class="step-fig"><img src="/assets/process/step-3.webp" width="500" height="430" alt="3단계 매체·블로그 배포 — 병원 기사가 실린 신문과 종이비행기, 검수 도장 일러스트" loading="lazy" decoding="async"></figure>
+        <div class="step-top"><span class="step-badge">03</span><span class="step-kicker">3단계</span></div>
+        <h3>매체·블로그 배포</h3>
+        <p class="step-meta">자체 3대 매체 · ABB PR · 약 30개 블로그</p>
+        <p>자체 3대 매체, ABB PR, 약 30개 자체 블로그·콘텐츠 채널로 객관적 병원 정보를 배포합니다. 모든 콘텐츠는 게시 전 의료광고 기준 검수를 거칩니다.</p>
+      </li>
+      <li class="step">
+        <figure class="step-fig"><img src="/assets/process/step-4.webp" width="500" height="430" alt="4단계 매주 측정·GEO 리포트 — 상승 꺾은선 그래프와 체크리스트 클립보드 일러스트" loading="lazy" decoding="async"></figure>
+        <div class="step-top"><span class="step-badge">04</span><span class="step-kicker">4단계</span></div>
+        <h3>매주 측정·GEO 리포트</h3>
+        <p class="step-meta">매주 같은 질문 세트 · AI 노출 지수·인용률</p>
+        <p>같은 질문 세트로 매주 5개 AI 엔진을 다시 측정해 AI 노출 지수·인용률 변화를 주간 리포트로 정리합니다. GEO 종합 지수, 5대 영역 점수, AI 플랫폼별 언급률·출처 인용률, 경쟁 병원 대비 점유율을 함께 갱신합니다.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
